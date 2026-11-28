@@ -19,5 +19,9 @@
   "busca_foto": "politician speaking microphone",
   "imagem": "/static/fotos/lula-pede-desculpas-a-fhc-apos-chamar-ex-presidente-de-morto-vivo.jpg",
   "imagem_legenda": "Imagem ilustrativa. Foto: © Foto H.-P.Haack / Wikimedia (CC BY 3.0)",
-  "imagem_social": "/static/cards/lula-pede-desculpas-a-fhc-apos-chamar-ex-presidente-de-morto-vivo.jpg"
+  "imagem_social": "/static/cards/lula-pede-desculpas-a-fhc-apos-chamar-ex-presidente-de-morto-vivo.jpg",
+  "redes": {
+    "facebook": "1439300552603682_122098586907566540",
+    "instagram": "18227630431340149"
+  }
 }
