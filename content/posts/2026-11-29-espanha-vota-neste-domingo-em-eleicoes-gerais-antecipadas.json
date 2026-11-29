@@ -19,5 +19,9 @@
   "busca_foto": "spain election voting ballot",
   "imagem": "/static/fotos/espanha-vota-neste-domingo-em-eleicoes-gerais-antecipadas.jpg",
   "imagem_legenda": "Imagem ilustrativa. Foto: Senado Federal / Wikimedia (CC BY 2.0)",
-  "imagem_social": "/static/cards/espanha-vota-neste-domingo-em-eleicoes-gerais-antecipadas.jpg"
+  "imagem_social": "/static/cards/espanha-vota-neste-domingo-em-eleicoes-gerais-antecipadas.jpg",
+  "redes": {
+    "facebook": "1439300552603682_122099447193566540",
+    "instagram": "17982981972138323"
+  }
 }
