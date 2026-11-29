@@ -19,5 +19,9 @@
   "busca_foto": "brazil congress building",
   "imagem": "/static/fotos/valdemar-diz-que-vai-se-reunir-com-lula-sobre-condenados-do-8-de-janeiro.jpg",
   "imagem_legenda": "Imagem ilustrativa. Foto: Leandro Neumann Ciuffo / Wikimedia (CC BY 2.0)",
-  "imagem_social": "/static/cards/valdemar-diz-que-vai-se-reunir-com-lula-sobre-condenados-do-8-de-janeiro.jpg"
+  "imagem_social": "/static/cards/valdemar-diz-que-vai-se-reunir-com-lula-sobre-condenados-do-8-de-janeiro.jpg",
+  "redes": {
+    "facebook": "1439300552603682_122098850529566540",
+    "instagram": "18198750643397040"
+  }
 }
