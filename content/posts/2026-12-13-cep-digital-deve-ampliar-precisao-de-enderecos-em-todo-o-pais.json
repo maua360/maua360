@@ -1,0 +1,20 @@
+{
+  "titulo": "CEP Digital deve ampliar precisão de endereços em todo o país",
+  "subtitulo": "Sistema usa geolocalização para identificar endereços por ponto no mapa; Santo André é pioneira no Grande ABC",
+  "categoria": "Notícias",
+  "tags": [
+    "cep digital",
+    "correios",
+    "endereçamento",
+    "grande abc",
+    "mauá"
+  ],
+  "data": "2026-12-13T20:21:46-03:00",
+  "slug": "cep-digital-deve-ampliar-precisao-de-enderecos-em-todo-o-pais",
+  "autor": "Redação",
+  "status": "publicado",
+  "conteudo_html": "<p>O Brasil passará a contar com o CEP Digital, um sistema modernizado de identificação de endereços que associa o Código de Endereçamento Postal a informações geográficas, demográficas e comerciais por meio de geolocalização e geoprocessamento.</p><p>A proposta é trocar códigos genéricos por uma localização exata de residências e estabelecimentos. No modelo tradicional de oito dígitos, um código pode abranger um bairro inteiro ou longos trechos de vias; já o sistema digital oferece detalhamento por ponto no mapa.</p><h2>Foco em periferias, comunidades afastadas e zonas rurais</h2><p>Segundo a reportagem, a mudança busca resolver problemas históricos de endereçamento em periferias urbanas, comunidades afastadas e zonas rurais, para que moradores tenham acesso a serviços de saúde, educação, saneamento e entregas do comércio eletrônico.</p><p>A base de dados também deve beneficiar empresas, que poderão otimizar rotas logísticas, e prefeituras. Com o cruzamento de indicadores socioeconômicos e territoriais, os municípios poderão mapear demandas regionais, planejar investimentos em infraestrutura urbana e acompanhar políticas públicas.</p><h2>Responsabilidade e próximos passos</h2><p>O desenvolvimento, a implantação e a gestão da plataforma ficarão a cargo da Empresa Brasileira de Correios e Telégrafos (ECT), que manterá a propriedade estratégica da base de dados. A portaria autoriza a estatal a firmar parcerias público-privadas ou acordos de cooperação internacional. O governo federal, porém, ainda não divulgou um cronograma oficial de lançamento para o público.</p><h2>Situação no Grande ABC</h2><p>Santo André é a cidade pioneira na região com o CEP Digital implantado em larga escala. Por meio de parceria entre a prefeitura, o Google e a startup naPorta, o município estabeleceu a meta de atender mais de 20 mil famílias em comunidades.</p><p>Mauá, São Bernardo do Campo e Diadema avançam na regularização de endereços pelo programa federal CEP Para Todos, desenvolvido em conjunto com os Correios. Diferente do sistema por geolocalização, essa iniciativa oficializa o nome de vielas e núcleos habitacionais junto às prefeituras, para que os Correios possam atribuir códigos postais tradicionais às áreas que antes não possuíam registro.</p>",
+  "fonte_nome": "Diário do Grande ABC",
+  "fonte_url": "https://www.dgabc.com.br/Noticia/4374097/cep-digital-deve-ampliar-precisao-de-enderecos-em-todo-pais",
+  "busca_foto": "postal address map"
+}
