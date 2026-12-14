@@ -1,0 +1,20 @@
+{
+  "titulo": "Alunas do Instituto Mauá criam app para proteger mulheres em São Caetano",
+  "subtitulo": "Aplicativo Ampara monitora trajetos, identifica áreas de risco e avisa contatos de confiança quando a comunicação é perdida",
+  "categoria": "Notícias",
+  "tags": [
+    "aplicativo",
+    "instituto mauá",
+    "segurança da mulher",
+    "são caetano",
+    "tecnologia"
+  ],
+  "data": "2026-12-13T23:05:20-03:00",
+  "slug": "alunas-do-instituto-maua-criam-app-para-proteger-mulheres-em-sao-caetano",
+  "autor": "Redação",
+  "status": "publicado",
+  "conteudo_html": "<p>Duas estudantes de Ciência da Computação do Instituto Mauá de Tecnologia, em São Caetano, criaram o Ampara, aplicativo voltado à proteção de mulheres. Maria Eduarda Rodrigues, de 22 anos, e Amanda Miliauskas Herculano, de 23, desenvolveram a ferramenta, que acompanha a localização da usuária, aponta trajetos com potencial de risco e avisa contatos de confiança quando a comunicação é interrompida.</p><h2>Como funciona</h2><p>Segundo Maria Eduarda, a ideia surgiu de um hábito comum entre mulheres: avisar onde estão, compartilhar a localização e pedir que alguém fique em linha até chegar em casa. Quando há uma mudança fora do padrão, o aplicativo pergunta primeiro se está tudo bem. Sem resposta, envia a localização aos contatos selecionados.</p><p>Amanda explica que o sistema cruza três fontes de dados: a localização do celular, os sensores do aparelho e do smartwatch e indicadores públicos de ocorrências da SSP (Secretaria da Segurança Pública de São Paulo). Com isso, a ferramenta considera o local e o horário em que a usuária está. Segundo ela, o uso de dados abertos e de ferramentas acessíveis permitiu desenvolver tudo dentro da faculdade.</p><h2>Desenvolvimento e testes</h2><p>O projeto começou em março deste ano e foi apresentado em 18 de novembro, como Trabalho de Conclusão de Curso (TCC). Maria Eduarda afirma que a equipe simulou trajetos e situações de risco e testou os alertas, o envio de mensagens e a conexão com o smartwatch, que atualmente funciona com o Galaxy Watch no Android. A próxima etapa é a validação, com acompanhamento de usuárias reais no dia a dia.</p><p>Amanda diz que o aplicativo ainda está em fase inicial. Entre as melhorias previstas estão o uso de inteligência artificial para aprender a rotina de cada usuária, a criação de uma assistente virtual e a expansão para outras cidades. O próximo passo é buscar apoio financeiro de investidores para transformar o estudo em produto.</p><h2>Papel da instituição</h2><p>O professor Rodrigo Bossini, coorientador do projeto, afirma que os orientadores ajudam a avaliar a viabilidade das ideias e a definir um escopo compatível com o tempo do curso. O trabalho passou por duas etapas de avaliação de uma banca, e as sugestões foram incorporadas. Segundo ele, a instituição contribuiu com a infraestrutura de nuvem e com a assistente virtual do aplicativo.</p><p>Bossini também afirma que o projeto ganhou visibilidade ao ser apresentado na Eureka 2026, feira de projetos do Instituto.</p>",
+  "fonte_nome": "Diário do Grande ABC",
+  "fonte_url": "https://www.dgabc.com.br/Noticia/4374110/alunas-do-instituto-maua-criam-app-para-proteger-mulheres",
+  "busca_foto": "women smartphone safety app"
+}
